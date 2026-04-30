@@ -1,0 +1,46 @@
+@page
+@model full_stack_Angular___.NET.Pages.Blog.CreateModel
+@{
+    ViewData["Title"] = "Create Post";
+    Layout = "_Layout";
+}
+
+<section class="min-h-screen py-12 px-4">
+    <div class="max-w-4xl mx-auto">
+        <a href="/Blog" class="inline-flex items-center gap-2 text-slate-400 hover:text-slate-200 mb-6 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            Back to Posts
+        </a>
+
+        <div class="glass-card p-8">
+            <h1 class="text-3xl font-bold bg-gradient-to-r from-violet-400 to-indigo-400 bg-clip-text text-transparent mb-8">Create New Post</h1>
+
+            <form method="post" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-slate-300 mb-2">Title</label>
+                    <input asp-for="Title" class="glass-input w-full" placeholder="An amazing blog title..." required />
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-300 mb-2">Summary</label>
+                    <textarea asp-for="Summary" rows="2" class="glass-input w-full" placeholder="Brief description..."></textarea>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-300 mb-2">Content (HTML supported)</label>
+                    <textarea asp-for="Content" rows="14" class="glass-input w-full font-mono text-sm" placeholder="Write your blog content..." required></textarea>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-300 mb-2">Cover Image URL</label>
+                    <input asp-for="CoverImageUrl" class="glass-input w-full" placeholder="https://..." />
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-300 mb-2">Tags (comma-separated)</label>
+                    <input asp-for="Tags" class="glass-input w-full" placeholder="tech, ai, programming" />
+                </div>
+                <div class="flex gap-3 pt-4">
+                    <button type="submit" class="btn-primary">Publish Post</button>
+                    <a href="/Blog" class="btn-ghost">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>

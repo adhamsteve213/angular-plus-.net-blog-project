@@ -1,0 +1,22 @@
+@page
+@model full_stack_Angular___.NET.Pages.Auth.OAuthCallbackModel
+@{
+    ViewData["Title"] = "Authenticating...";
+    Layout = "_Layout";
+}
+
+<section class="min-h-screen flex items-center justify-center">
+    <div class="text-center">
+        <div class="loader-lg mx-auto mb-6"></div>
+        <h2 class="text-2xl font-bold text-slate-200">Authenticating...</h2>
+        <p class="text-slate-400 mt-2">Please wait while we verify your identity</p>
+    </div>
+</section>
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <script>
+        alert("Authentication failed: @Model.ErrorMessage");
+        window.location.href = "/Auth/Login";
+    </script>
+}

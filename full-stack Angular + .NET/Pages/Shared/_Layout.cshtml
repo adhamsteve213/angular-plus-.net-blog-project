@@ -1,0 +1,340 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - BlogAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #030712;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        /* === 3D ANIMATED BACKGROUND === */
+        .scene-bg {
+            position: fixed; inset: 0; z-index: -1; overflow: hidden;
+            perspective: 1200px;
+        }
+        .scene-bg .orb {
+            position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.35;
+            animation: orbFloat 20s ease-in-out infinite;
+        }
+        .scene-bg .orb-1 { width: 500px; height: 500px; background: #6366f1; top: -10%; left: -10%; animation-delay: 0s; }
+        .scene-bg .orb-2 { width: 400px; height: 400px; background: #8b5cf6; bottom: -5%; right: -5%; animation-delay: -7s; }
+        .scene-bg .orb-3 { width: 350px; height: 350px; background: #06b6d4; top: 40%; left: 50%; animation-delay: -14s; }
+        .scene-bg .grid-3d {
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(99,102,241,.06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(99,102,241,.06) 1px, transparent 1px);
+            background-size: 60px 60px;
+            transform: perspective(500px) rotateX(60deg) translateY(-50%);
+            transform-origin: center top;
+            animation: gridScroll 30s linear infinite;
+        }
+        @@keyframes orbFloat {
+            0%, 100% { transform: translate(0, 0) scale(1) rotateZ(0deg); }
+            25% { transform: translate(50px, -40px) scale(1.1) rotateZ(5deg); }
+            50% { transform: translate(-30px, 60px) scale(0.95) rotateZ(-3deg); }
+            75% { transform: translate(40px, 20px) scale(1.05) rotateZ(7deg); }
+        }
+        @@keyframes gridScroll {
+            0% { background-position: 0 0; }
+            100% { background-position: 0 60px; }
+        }
+
+        /* === PARTICLES === */
+        .particles { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+        .particle {
+            position: absolute; width: 3px; height: 3px; background: rgba(139,92,246,.5);
+            border-radius: 50%; animation: particleRise linear infinite;
+        }
+        @@keyframes particleRise {
+            0% { transform: translateY(100vh) scale(0); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+        }
+
+        /* === GLASS MORPHISM === */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(148, 163, 184, 0.08);
+            border-radius: 1.25rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(139, 92, 246, 0.2);
+            box-shadow: 0 0 40px rgba(139, 92, 246, 0.08);
+            transform: translateY(-2px);
+        }
+        .auth-card {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            border-radius: 1.5rem;
+            padding: 2.5rem;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+        }
+        .blog-card {
+            background: rgba(15, 23, 42, 0.5);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(148, 163, 184, 0.06);
+            border-radius: 1.25rem;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: perspective(800px) rotateY(0deg);
+        }
+        .blog-card:hover {
+            border-color: rgba(139,92,246,0.3);
+            box-shadow: 0 20px 60px rgba(139,92,246,0.1), 0 0 0 1px rgba(139,92,246,0.1);
+            transform: perspective(800px) rotateY(-2deg) translateY(-4px) scale(1.01);
+        }
+
+        /* === INPUTS === */
+        .glass-input {
+            background: rgba(15, 23, 42, 0.5);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+            border-radius: 0.75rem;
+            padding: 0.75rem 1rem;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+        .glass-input:focus {
+            border-color: rgba(139, 92, 246, 0.5);
+            box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15), 0 0 20px rgba(139, 92, 246, 0.1);
+        }
+        .glass-input::placeholder { color: #475569; }
+
+        /* === OTP INPUT === */
+        .otp-digit {
+            width: 52px; height: 60px;
+            background: rgba(15, 23, 42, 0.6);
+            border: 2px solid rgba(148,163,184,0.12);
+            border-radius: 0.75rem;
+            text-align: center;
+            font-size: 1.5rem; font-weight: 700;
+            color: #e2e8f0; outline: none;
+            transition: all 0.3s ease;
+        }
+        .otp-digit:focus {
+            border-color: #8b5cf6;
+            box-shadow: 0 0 0 3px rgba(139,92,246,0.2), 0 0 20px rgba(139,92,246,0.15);
+            transform: scale(1.08);
+        }
+
+        /* === BUTTONS === */
+        .btn-primary {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: white; font-weight: 600;
+            padding: 0.75rem 1.5rem; border-radius: 0.75rem;
+            transition: all 0.3s ease;
+            display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+            border: none; cursor: pointer; text-decoration: none;
+            box-shadow: 0 4px 16px rgba(99,102,241,0.3);
+        }
+        .btn-primary:hover {
+            box-shadow: 0 8px 30px rgba(99,102,241,0.4);
+            transform: translateY(-2px);
+        }
+        .btn-glow {
+            background: linear-gradient(135deg, #7c3aed, #a855f7, #ec4899);
+            color: white; font-weight: 600;
+            padding: 0.75rem 1.5rem; border-radius: 0.75rem;
+            transition: all 0.3s ease;
+            display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+            border: none; cursor: pointer; text-decoration: none;
+            box-shadow: 0 4px 20px rgba(168,85,247,0.35);
+            position: relative; overflow: hidden;
+        }
+        .btn-glow::before {
+            content: ''; position: absolute; inset: -2px;
+            background: linear-gradient(135deg, #7c3aed, #a855f7, #ec4899, #7c3aed);
+            border-radius: inherit; z-index: -1;
+            animation: shimmer 3s linear infinite;
+            background-size: 200% 200%;
+        }
+        .btn-glow:hover { transform: translateY(-2px); box-shadow: 0 8px 40px rgba(168,85,247,0.5); }
+        .btn-ghost {
+            background: transparent; color: #94a3b8; font-weight: 500;
+            padding: 0.75rem 1.5rem; border-radius: 0.75rem;
+            border: 1px solid rgba(148,163,184,0.15);
+            transition: all 0.3s; cursor: pointer; text-decoration: none;
+            display: inline-flex; align-items: center; justify-content: center;
+        }
+        .btn-ghost:hover { border-color: rgba(148,163,184,0.3); color: #e2e8f0; }
+        .btn-danger {
+            background: linear-gradient(135deg, #dc2626, #ef4444);
+            color: white; font-weight: 600;
+            padding: 0.75rem 1.5rem; border-radius: 0.75rem;
+            border: none; cursor: pointer; text-decoration: none;
+            display: inline-flex; align-items: center; justify-content: center;
+            box-shadow: 0 4px 16px rgba(220,38,38,0.3);
+            transition: all 0.3s;
+        }
+        .btn-danger:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(220,38,38,0.4); }
+        .btn-social {
+            display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+            padding: 0.75rem; border-radius: 0.75rem;
+            background: rgba(15,23,42,0.5);
+            border: 1px solid rgba(148,163,184,0.12);
+            color: #e2e8f0; font-weight: 500; font-size: 0.9rem;
+            transition: all 0.3s; text-decoration: none; cursor: pointer;
+        }
+        .btn-social:hover { background: rgba(30,41,59,0.8); border-color: rgba(148,163,184,0.25); transform: translateY(-1px); }
+
+        /* === ANIMATIONS === */
+        .floating { animation: float 6s ease-in-out infinite; }
+        @@keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+        }
+        .pulse-glow { animation: pulseGlow 3s ease-in-out infinite; }
+        @@keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(139,92,246,0.2); }
+            50% { box-shadow: 0 0 40px rgba(139,92,246,0.4); }
+        }
+        @@keyframes shimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .slide-up {
+            animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @@keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .loader, .loader-lg {
+            border: 3px solid rgba(139,92,246,0.2);
+            border-top-color: #8b5cf6;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            display: inline-block;
+        }
+        .loader { width: 18px; height: 18px; vertical-align: middle; }
+        .loader-lg { width: 48px; height: 48px; }
+        @@keyframes spin { to { transform: rotate(360deg); } }
+
+        /* === NAV 3D === */
+        .nav-glass {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(148,163,184,0.06);
+        }
+        .nav-link-hover {
+            position: relative; transition: all 0.3s;
+        }
+        .nav-link-hover::after {
+            content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px;
+            background: linear-gradient(90deg, #6366f1, #8b5cf6);
+            transition: width 0.3s;
+        }
+        .nav-link-hover:hover::after { width: 100%; }
+        .nav-link-hover:hover { color: #c4b5fd; }
+
+        /* === PROSE CONTENT === */
+        .prose-content h1, .prose-content h2, .prose-content h3 { color: #f1f5f9; font-weight: 700; margin: 1.5em 0 0.5em; }
+        .prose-content h1 { font-size: 2em; }
+        .prose-content h2 { font-size: 1.5em; }
+        .prose-content h3 { font-size: 1.25em; }
+        .prose-content p { margin: 1em 0; line-height: 1.8; }
+        .prose-content ul, .prose-content ol { padding-left: 1.5em; margin: 1em 0; }
+        .prose-content li { margin: 0.5em 0; }
+        .prose-content a { color: #818cf8; text-decoration: underline; }
+        .prose-content code { background: rgba(99,102,241,0.15); padding: 0.2em 0.4em; border-radius: 0.25em; font-size: 0.9em; }
+        .prose-content blockquote { border-left: 3px solid #6366f1; padding-left: 1em; color: #94a3b8; font-style: italic; margin: 1.5em 0; }
+
+        .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+        /* Page transitions */
+        main { animation: fadeIn 0.5s ease-out; }
+        @@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <!-- 3D Animated Background -->
+    <div class="scene-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-3d"></div>
+    </div>
+
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <header class="nav-glass sticky top-0 z-50">
+        <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2 text-xl font-bold group">
+                <span class="bg-gradient-to-r from-violet-500 to-indigo-500 p-1.5 rounded-lg group-hover:shadow-lg group-hover:shadow-violet-500/20 transition">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </span>
+                <span class="bg-gradient-to-r from-violet-400 to-indigo-400 bg-clip-text text-transparent">BlogAI</span>
+            </a>
+
+            <div class="flex items-center gap-6">
+                <a href="/" class="text-sm text-slate-400 nav-link-hover">Home</a>
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <a href="/Blog" class="text-sm text-slate-400 nav-link-hover">My Posts</a>
+                    <a href="/Blog/AiGenerate" class="text-sm text-slate-400 nav-link-hover">AI Generate</a>
+                    <div class="flex items-center gap-3 pl-4 border-l border-slate-700">
+                        <span class="text-sm text-slate-300 hidden sm:inline">@User.Identity.Name</span>
+                        <a href="/Auth/Logout" class="text-sm text-red-400 hover:text-red-300 transition">Logout</a>
+                    </div>
+                }
+                else
+                {
+                    <a href="/Auth/Login" class="text-sm text-slate-400 nav-link-hover">Sign In</a>
+                    <a href="/Auth/Signup" class="btn-primary text-sm py-2 px-4">Get Started</a>
+                }
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer class="border-t border-slate-800/50 mt-20">
+        <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-slate-500 text-sm">&copy; @DateTime.Now.Year BlogAI — AI-Powered Blogging Platform</p>
+            <div class="flex gap-6">
+                <a href="/Privacy" class="text-slate-500 hover:text-slate-300 text-sm transition">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Particle Generator -->
+    <script>
+        (function() {
+            const container = document.getElementById('particles');
+            if (!container) return;
+            for (let i = 0; i < 30; i++) {
+                const p = document.createElement('div');
+                p.className = 'particle';
+                p.style.left = Math.random() * 100 + '%';
+                p.style.animationDuration = (8 + Math.random() * 12) + 's';
+                p.style.animationDelay = Math.random() * 10 + 's';
+                p.style.width = p.style.height = (2 + Math.random() * 3) + 'px';
+                container.appendChild(p);
+            }
+        })();
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

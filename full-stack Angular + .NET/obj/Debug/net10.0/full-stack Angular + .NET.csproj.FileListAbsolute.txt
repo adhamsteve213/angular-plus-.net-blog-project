@@ -1,0 +1,106 @@
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\appsettings.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\full-stack Angular + .NET.staticwebassets.runtime.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\full-stack Angular + .NET.staticwebassets.endpoints.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\full-stack Angular + .NET.exe
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\full-stack Angular + .NET.deps.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\full-stack Angular + .NET.runtimeconfig.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\full-stack Angular + .NET.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\full-stack Angular + .NET.pdb
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.AssemblyInfo.cs
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.RazorAssemblyInfo.cache
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.RazorAssemblyInfo.cs
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\scopedcss\bundle\full-stack Angular + .NET.styles.css
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\scopedcss\projectbundle\full-stack Angular + .NET.bundle.scp.css
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\c81h7jyuws-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\gemk2i9ckn-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\wzqrj82lsm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\zvhazyyu9y-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\s9kztsxuga-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\iexwo149y2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\9mlud7psfb-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\nml16m9yx3-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\zyz8dzwy4w-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\mbsntsa459-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\n0xaczeuer-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\cpv66izpzh-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\tozzj75mk1-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\ifrmazxji5-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\z0c4vasu3h-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\57sdm7oxpo-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\l6o9tlexwc-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\bwiad7y70q-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\r7fgoc01m3-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\qnc0z3gtxz-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\9slfz4l85m-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\pirxv7ohbk-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\invgqyrbes-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\mdjtvz3x1l-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\3xziyaa0r5-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\3ke9nb0bfd-{0}-06098lyss8-06098lyss8.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\qef9a751ha-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\6y6p7hbvgs-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\x8ecc571xh-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\gvuamii828-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\vj3ky4v219-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\uvnamu8cua-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\6gdry00gtp-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\kizl6byp75-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\hpsljrj7ke-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\r0ns7xbust-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\w4q6kptklz-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\wzfcju12c4-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\03n5c5fyhr-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\28qgklszjz-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\8d6kqvzxzd-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\7yun65oll5-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\vk2n6th17r-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\n8p3hdkuow-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\i89df6ty9y-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\ctlpkh0l9l-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\lhjy7azhag-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\ay7d5lserm-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\vk1akw1ena-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\6zdh46fgh2-{0}-356vix0kms-356vix0kms.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\8quaesjwo4-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\1lvyj1z8ng-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\nbfnnv00ot-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\wfdrdovjbd-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\aq7sfmdrul-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\gjcqpb5dia-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\dk9bw2db50-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\da5913ngg5-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\0kyjh2q98a-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\bv4btwecor-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\6lgchwf8cj-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\i69976i2sk-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\2m7vhhurk8-{0}-kobz5jsfqi-kobz5jsfqi.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\compressed\yje5bahvgv-{0}-kobz5jsfqi-kobz5jsfqi.gz
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\refint\full-stack Angular + .NET.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.pdb
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.genruntimeconfig.cache
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\ref\full-stack Angular + .NET.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\MySqlConnector.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-stack Angular + .NET.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\obj\Debug\net10.0\full-sta.0C23158B.Up2Date
+C:\Users\user\source\repos\full-stack Angular + .NET\full-stack Angular + .NET\bin\Debug\net10.0\NodeMailer\package-lock.json
